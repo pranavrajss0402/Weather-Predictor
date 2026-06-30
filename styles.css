@@ -1,0 +1,135 @@
+:root {
+    font-family: system-ui, Arial, sans-serif;
+}
+
+/* ===== Background ===== */
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(180deg, #cbe8ff, #ffffff);
+}
+
+/* ===== Container ===== */
+.container {
+    width: 380px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    background: white;
+    animation: fadeIn 0.6s ease;
+}
+
+/* ===== Logo ===== */
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.logo-text {
+    font-size: 28px;
+    font-weight: bold;
+    color: #0077ff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== Search Box ===== */
+.search {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: 0.2s;
+}
+
+/* Input Focus Effect */
+input:focus {
+    border-color: #0077ff;
+    box-shadow: 0 0 4px rgba(0, 119, 255, 0.4);
+}
+
+/* ===== Button ===== */
+button {
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: none;
+    background: #0077cc;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #005fa3;
+}
+
+/* ===== Result Section ===== */
+.result {
+    margin-top: 12px;
+}
+
+.message {
+    color: #444;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* ===== Weather Card Box ===== */
+.weather-card {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #e8e8e8;
+    background: #f8fcff;
+}
+
+.small {
+    font-size: 13px;
+    color: #444;
+}
+
+/* ===== Weather Icon ===== */
+.weather-icon {
+    width: 120px;
+    height: 120px;
+    display: block;
+    margin: 10px auto;
+}
+
+/* ===== Alerts ===== */
+.alert {
+    margin-top: 12px;
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+    font-size: 14px;
+}
+
+.alert.rain {
+    background: #0077cc;
+    color: white;
+}
+
+.alert.sun {
+    background: #ffeb3b;
+    color: #444;
+}
+
+/* ===== Fade In Animation ===== */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
